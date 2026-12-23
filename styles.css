@@ -9,3 +9,5 @@
 
 .sidebar-backdrop{display:none}
 @media(max-width:700px){.sidebar{z-index:12}.sidebar-backdrop{position:fixed;inset:0;z-index:11;border:0;background:rgba(7,24,14,.48);display:block;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility .2s}.sidebar-backdrop.visible{opacity:1;visibility:visible;pointer-events:auto}.menu-button{position:relative;z-index:13;min-width:40px;min-height:40px;border-radius:9px}.menu-button:active{background:var(--lime)}.sidebar{padding-top:20px}.nav-item{min-height:46px;font-size:13px}.nav-item em{font-size:11px}}
+
+.stat-action{appearance:none;-webkit-appearance:none;text-align:left;font:inherit;color:inherit;width:100%;cursor:pointer;position:relative;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}.stat-action:hover,.stat-action:focus-visible{transform:translateY(-2px);border-color:var(--lime);box-shadow:0 8px 22px rgba(0,59,32,.13);outline:none}.stat-action:focus-visible{outline:3px solid var(--lime);outline-offset:3px}.stat-link{display:block;margin-top:12px;font-size:10px;font-weight:800;color:var(--green)}.stat-action:hover .stat-link{color:var(--forest)}
