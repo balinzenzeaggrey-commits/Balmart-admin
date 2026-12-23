@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123d2c"><meta name="description" content="Balmart administration workspace">
+<title>Balmart Control Centre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<div id="loginScreen" class="login-shell">
+ <div class="login-brand"><div class="brand-mark">B</div><div><b>Balmart</b><span>CONTROL CENTRE</span></div></div>
+ <div class="login-card">
+  <div class="eyebrow">SECURE ADMIN ACCESS</div><h1>Welcome back.</h1><p class="muted">Sign in with your authorised Balmart administrator account.</p>
+  <form id="loginForm">
+   <label>Email address<input id="email" type="email" autocomplete="username" placeholder="you@example.com" required></label>
+   <label>Password<div class="password-wrap"><input id="password" type="password" autocomplete="current-password" placeholder="Your password" required><button type="button" class="show-pass" id="togglePassword">Show</button></div></label>
+   <button class="primary full" type="submit" id="loginButton">Sign in securely <span>↗</span></button>
+  </form><div id="loginMessage" class="message" role="status"></div>
+  <div class="login-foot"><span class="lock">▣</span> Protected by Balmart identity and access controls</div>
+ </div><div class="login-bottom">BALMART · YOUR MARKETPLACE, REIMAGINED.</div>
+</div>
+<div id="appShell" class="app-shell hidden">
+ <aside class="sidebar" id="sidebar">
+  <div class="side-brand"><div class="brand-mark">B</div><div><b>Balmart</b><span>CONTROL CENTRE</span></div></div>
+  <div class="workspace-label">WORKSPACE</div>
+  <nav id="mainNav">
+   <button class="nav-item active" data-page="overview"><i>◫</i>Overview</button>
+   <button class="nav-item" data-page="sellers"><i>♙</i>Seller applications <em id="sellerBadge">0</em></button>
+   <button class="nav-item" data-page="listings"><i>▧</i>Marketplace listings</button>
+   <button class="nav-item" data-page="customers"><i>◎</i>Customers</button>
+   <button class="nav-item" data-page="staff"><i>♧</i>Team & permissions</button>
+   <button class="nav-item" data-page="activity"><i>◷</i>Activity log</button>
+   <button class="nav-item" data-page="support"><i>✉</i>Support inbox <em id="supportBadge">0</em></button>
+  </nav>
+  <div class="side-bottom"><div class="security-card"><div class="security-icon">✓</div><div><b>Access protected</b><span>Role-based permissions active</span></div></div><button id="logoutButton" class="logout">↪ <span>Sign out</span></button></div>
+ </aside>
+ <main class="main-area">
+  <header class="topbar"><button id="menuButton" class="menu-button" aria-label="Open navigation">☰</button><div class="crumb"><span>Workspace</span><b>/</b><strong id="crumbPage">Overview</strong></div><div class="top-actions"><span class="live-dot"></span><span class="live-label">System connected</span><div class="top-user"><div class="avatar" id="userAvatar">B</div><div><b id="userName">Administrator</b><span id="userRole">Admin</span></div></div></div></header>
+  <section class="content">
+   <div id="pageHeading" class="page-heading"><div><div class="eyebrow">YOUR MARKETPLACE AT A GLANCE</div><h1>Good day. <span class="wave">✦</span></h1><p>Here’s what’s happening across Balmart today.</p></div><button class="secondary" id="refreshButton">↻ Refresh data</button></div>
+   <div id="pageContent"><div class="loading"><span class="spinner"></span> Loading your workspace…</div></div>
+  </section>
+  <footer class="footer"><span>© <span id="year"></span> Balmart. All rights reserved.</span><span>Built for better marketplace operations <b>●</b></span></footer>
+ </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<div id="modalRoot"></div>
+</body></html>
