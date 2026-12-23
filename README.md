@@ -36,4 +36,4 @@ The dashboard relies on the existing RLS policies and database RPC functions. Ad
 
 ## Notes
 
-This is a first production-ready dashboard implementation against the current database schema. Test the full sign-in and each action using the authorised super-admin account before sharing the Cloudflare URL with other staff.
+This is the first complete dashboard build against the current database schema. Complete a live sign-in and test each action using the authorised super-admin account before sharing the Cloudflare URL with other staff.
