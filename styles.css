@@ -6,3 +6,6 @@
 /* Balmart brand palette and keyboard/touch clarity */
 .nav-item:focus-visible,.primary:focus-visible,.secondary:focus-visible,.tiny:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
 .nav-item.active i{color:var(--forest)}
+
+.sidebar-backdrop{display:none}
+@media(max-width:700px){.sidebar{z-index:12}.sidebar-backdrop{position:fixed;inset:0;z-index:11;border:0;background:rgba(7,24,14,.48);display:block;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility .2s}.sidebar-backdrop.visible{opacity:1;visibility:visible;pointer-events:auto}.menu-button{position:relative;z-index:13;min-width:40px;min-height:40px;border-radius:9px}.menu-button:active{background:var(--lime)}.sidebar{padding-top:20px}.nav-item{min-height:46px;font-size:13px}.nav-item em{font-size:11px}}
